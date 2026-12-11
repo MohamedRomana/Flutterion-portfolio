@@ -428,7 +428,7 @@ export const projects: Project[] = [
     featured: false,
     isPrivate: false,
     links: {
-      drive: "https://drive.google.com/file/d/1WNilV-Ve87c87OSdAf4F9NdIrxJidkZF/view",
+      drive: "https://drive.google.com/file/d/1D4deEs8Y8iYxOLL-ViWzBUlrJNgY5khv/view",
     },
     overview:
       "Satha (سطحة) is a complete on-demand roadside-rescue platform that gets a flatbed tow truck to a stranded car within minutes — no matter the problem. It spans three connected apps: a customer app to request and track a tow, a driver app for tow operators to receive and fulfil requests, and an admin dashboard to manage customers, drivers, and live orders across the whole system.",
@@ -494,7 +494,7 @@ export const projects: Project[] = [
     featured: false,
     isPrivate: false,
     links: {
-      drive: "https://drive.google.com/file/d/1J6u42cEEEe19DG7ZEAoEZXvwkmts1dnu/view",
+      drive: "https://drive.google.com/file/d/11Rvd31JN6UfHVvMLOrPIH33QpsVTg4-e/view",
     },
     overview:
       "Speak Mate is a speech-therapy and communication companion for people with special needs. It pairs an AAC communication board — where users tap symbols to build a sentence and have it spoken aloud — with gamified pronunciation exercises, an AI assistant, progress tracking, and direct follow-up with speech therapists, all wrapped in a deeply accessible interface.",
@@ -557,7 +557,7 @@ export const projects: Project[] = [
     featured: false,
     isPrivate: false,
     links: {
-      drive: "https://drive.google.com/file/d/1d37emftBsUUegvs4V7mb26TXGyUToAqC/view",
+      drive: "https://drive.google.com/file/d/13dJS8ZSKrn0dt-nuXsqpMKzbZLNxgOM3/view",
     },
     overview:
       "Hidaya (هداية) is a meaningful Quran companion designed to make reading, listening, and reflecting on the Holy Quran simple, accessible, and peaceful. It keeps users connected to their daily recitation with clear Surah navigation, accurate verses, audio playback, and bookmarks.",
@@ -600,7 +600,7 @@ export const projects: Project[] = [
     featured: false,
     isPrivate: false,
     links: {
-      drive: "https://drive.google.com/file/d/13MJHZEczcWH1m1ZGbqVCoSZ3qUjtBEPQ/view",
+      drive: "https://drive.google.com/file/d/1clsi0D83RjFGplsTlX2swtC0dV3qyA8y/view",
     },
     overview:
       "Pocket Mind is a smart personal productivity companion designed to help you capture ideas, organise your thoughts, and stay focused throughout the day. It keeps notes, tasks, reminders, and important moments in one simple, easy-to-use space.",
@@ -643,7 +643,7 @@ export const projects: Project[] = [
     featured: false,
     isPrivate: false,
     links: {
-      drive: "https://drive.google.com/file/d/1wDzPqvvhYxHkV7CgI4j_X48qMAXvNwYJ/view",
+      drive: "https://drive.google.com/file/d/1RN-P4fmbk5UzWT37l6Uoecjs9pRLXgHV/view",
     },
     overview:
       "Unicourse is a smart learning companion designed to make the educational journey simpler, more organised, and more engaging. It helps learners discover courses, access learning materials, follow their progress, and stay on track — all in one smooth, easy-to-use experience.",
