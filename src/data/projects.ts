@@ -393,26 +393,23 @@ export const projects: Project[] = [
 
   {
     slug: "naji-restaurant",
-    name: "Naji Restaurant",
-    nativeName: "مطاعم ناجي الحربي",
-    tagline: "Mobile ordering app for Naji Al-Harbi — authentic kebab, a heritage taste since 1951.",
+    name: "Shawaya",
+    nativeName: "شواية",
+    tagline: "Mobile ordering app for Shawaya — authentic kebab, a heritage taste since 1951.",
     category: "Restaurant",
-    platform: "both",
+    platform: "ios",
     accent: "#22d3ee",
     imageCount: 4,
     storeShots: true,
     featured: false,
     isPrivate: false,
-    // NOTE: Not described in the CV — copy below is grounded in the published
-    // App Store listing and the app's own screens (Naji Al-Harbi kebab
-    // restaurant, est. 1951). Tweak the wording if you'd like it more specific.
+    // Formerly "Naji Al-Harbi Restaurants" (مطاعم ناجي الحربي); renamed to
+    // Shawaya and currently published on the App Store only.
     links: {
-      appStore:
-        "https://apps.apple.com/us/app/%D9%85%D8%B7%D8%A7%D8%B9%D9%85-%D9%86%D8%A7%D8%AC%D9%8A-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8%D9%8A-%D9%84%D9%84%D9%83%D8%A8%D8%A7%D8%A8/id6447362219",
-      playStore: "https://play.google.com/store/apps/details?id=com.efada.kababNagy",
+      appStore: "https://apps.apple.com/us/app/%D8%B4%D9%88%D8%A7%D9%8A%D8%A9/id6844080014",
     },
     overview:
-      "A mobile ordering app for Naji Al-Harbi Restaurant — a heritage kebab eatery serving its authentic taste since 1951 — letting customers browse the menu and order their favourite dishes from their phone.",
+      "A mobile ordering app for Shawaya (شواية) — a heritage kebab eatery serving its authentic taste since 1951 — letting customers browse the menu and order their favourite dishes from their phone.",
     problem:
       "A well-known heritage restaurant wanted its own branded app so loyal customers could browse the menu and order directly, instead of relying on third-party platforms.",
     solution:
