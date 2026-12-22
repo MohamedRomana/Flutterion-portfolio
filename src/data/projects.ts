@@ -140,6 +140,73 @@ export const projects: Project[] = [
   },
 
   {
+    slug: "qerfa",
+    name: "Cinnamon Taste",
+    nativeName: "مذاق القرفة",
+    tagline: "Ordering app for a cinnamon-roll café — fresh Cinnabon, desserts, and specialty coffee from the nearest branch.",
+    category: "Café & Bakery",
+    platform: "both",
+    accent: "#a0703c",
+    imageCount: 5,
+    storeShots: true,
+    featured: true,
+    isPrivate: false,
+    links: {
+      appStore:
+        "https://apps.apple.com/us/app/%D9%85%D8%B0%D8%A7%D9%82-%D8%A7%D9%84%D9%82%D8%B1%D9%81%D9%87/id6845129826",
+      playStore: "https://play.google.com/store/apps/details?id=com.efadh.qerfa",
+    },
+    overview:
+      "Cinnamon Taste (مذاق القرفة) is the ordering app for a Saudi café chain built around fresh cinnamon rolls, desserts, and specialty coffee. It puts the full menu, weekly offers, and every branch into one warm, Arabic-first app — from picking the nearest branch to tracking the courier to the customer's door.",
+    problem:
+      "Customers had no direct way to order from the café: no single place to see the full menu with prices, discover weekly offers, know which branch was closest, or follow an order once it was placed.",
+    solution:
+      "I built a location-aware ordering experience: the home screen detects the nearest branch, surfaces weekly offers, categories, and best-sellers, and offers instant search. A categorised menu with ratings and one-tap add-to-cart feeds a smart cart with item options, quantity controls, discount codes, and a clear tax-inclusive total — followed by live order tracking from confirmation to delivery.",
+    role:
+      "Flutter Developer — built the app end-to-end: nearest-branch detection, home and menu discovery, search and favourites, cart and checkout with promo codes, order history, and live order tracking.",
+    features: [
+      "Nearest-branch detection with distance, plus a full branches list",
+      "Home hub with weekly offers, categories & best-sellers",
+      "Quick search across Cinnabon, coffee, and desserts",
+      "Categorised menu with prices, ratings, sorting & favourites",
+      "One-tap add to cart with a floating cart summary",
+      "Smart cart — item options, quantities, discount codes & tax-inclusive totals",
+      "Current & past orders with live status and courier tracking",
+      "Arabic-first RTL interface with a warm cinnamon-and-cream identity",
+    ],
+    stack: [
+      "Flutter",
+      "Dart",
+      "BLoC",
+      "Dio",
+      "REST APIs",
+      "Google Maps API",
+      "Geolocator",
+      "Firebase Messaging",
+      "ScreenUtil",
+    ],
+    decisions: [
+      "Made the nearest branch the starting point of the app, so menu availability, delivery, and pickup are always tied to the right location.",
+      "Kept add-to-cart one tap away from every product card, with a persistent cart bar, to shorten the path from craving to checkout.",
+      "Designed the visual layer around the brand itself — cinnamon browns on warm cream — so the app feels like walking into the café.",
+    ],
+    challenges: [
+      {
+        challenge:
+          "Showing customers the right menu and delivery details when the café runs several branches across the city.",
+        solution:
+          "Location-aware branch selection on launch, with a manual switcher, scopes the experience to the closest branch while keeping every other branch one tap away.",
+      },
+      {
+        challenge:
+          "Keeping customers confident after checkout, when an order moves through confirmation, preparation, and courier assignment.",
+        solution:
+          "A dedicated orders screen with per-order progress bars, live status labels, and courier tracking makes every step visible until the order arrives.",
+      },
+    ],
+  },
+
+  {
     slug: "almustarih",
     name: "Almustarih",
     nativeName: "المستريح",

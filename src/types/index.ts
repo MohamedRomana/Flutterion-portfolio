@@ -20,7 +20,8 @@ export type ProjectCategory =
   | "Islamic / Lifestyle"
   | "Health / Accessibility"
   | "Restaurant"
-  | "Heritage Commerce";
+  | "Heritage Commerce"
+  | "Café & Bakery";
 
 export interface ProjectLinks {
   /** Placeholder values (e.g. "#") are intentional — replace with real URLs. */
